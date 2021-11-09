@@ -10,4 +10,4 @@ Added new constraints on events in the schedule
 
 Added new solvers to find the optimal schedule
 
-- Initial solver, MatchingSolver, supporting SlotsConstraint, AllInConstraint
+- MatchingSolver - supports SlotsConstraint and AllInConstraint
