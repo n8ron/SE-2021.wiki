@@ -1,13 +1,15 @@
-### Added
+## Functionality
 
+### New functionality
 - Support for UserAvailabilityConstraint in MatchingSolver
 
-### Changed
+### Renaming
+- AllInConstraint renamed to EventsRequiredConstraint
+- PreferConstraint renamed to UserPreferConstraints
+- AvailabilityConstraint renamed to UserAvailabilityConstraint
 
-- Better documentation for solver and constraints
-- Constraints Renaming and interface changing
+### Improvement of work speed
 - MatchingSolver performance improved by using RangeSet
-
 
 ### Fixed
 
