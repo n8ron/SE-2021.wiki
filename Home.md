@@ -13,9 +13,6 @@ Let's say you're trying to find a convenient time for a business meeting or to s
 
 Unless you can avoid all of this by using plameet
 
-## What is done
-
-TODO
 
 ## Versions
 
