@@ -13,3 +13,11 @@ Let's say you're trying to find a convenient time for a business meeting or to s
 
 Unless you can avoid all of this by using plameet
 
+## What is done
+
+TODO
+
+## Versions
+
+* [[0.2.0|Version 0.2.0]]
+* [[0.1.0|Version 0.1.0]]
