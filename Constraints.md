@@ -10,7 +10,11 @@ This page describes all of the constraints on the schedule
 
   Constraint marking that each event must be places in one of time slots and only one event per slot
 
-  Constructor signature: `TimeSlotsConstraint(slots: List<TimeRange>)`
+  Constructor signatures: 
+
+  * `TimeSlotsConstraint(slots: List<TimeRange>)`
+
+  * `TimeSlotsConstraint(slots: List<TimeStamp>, duration: Duration`
 
 * `ru.hse.plameet.core.constraints.UserAvailabilityConstraint`
 
