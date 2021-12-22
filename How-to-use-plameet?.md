@@ -74,3 +74,5 @@ events = listOf(
 schedule = WeighedMatchingSolver.solve(events, listOf(slots, prefer))
 schedule == null
 ```
+
+Before using the solver, be sure to check what conditions it can fulfill
