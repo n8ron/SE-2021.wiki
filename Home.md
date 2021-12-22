@@ -13,6 +13,11 @@ Let's say you're trying to find a convenient time for a business meeting or to s
 
 Unless you can avoid all of this by using plameet
 
+## Some more links
+
+[CHANGELOG](CHANGELOG.md)
+
+[ROADMAP](ROADMAP.md)
 
 ## Versions
 
