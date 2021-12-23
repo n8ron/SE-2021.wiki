@@ -13,13 +13,13 @@ Let's say you're trying to find a convenient time for a business meeting or to s
 
 Unless you can avoid all of this by using plameet
 
+## Versions
+
+* [[0.2.0|Version 0.2.0]]
+* [[0.1.0|Version 0.1.0]]
+
 ## Some more links
 
 [CHANGELOG.md](https://github.com/n8ron/SE-2021/blob/main/CHANGELOG.md)
 
 [ROADMAP.md](https://github.com/n8ron/SE-2021/blob/main/ROADMAP.md)
-
-## Versions
-
-* [[0.2.0|Version 0.2.0]]
-* [[0.1.0|Version 0.1.0]]
