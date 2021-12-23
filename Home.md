@@ -15,9 +15,9 @@ Unless you can avoid all of this by using plameet
 
 ## Some more links
 
-[CHANGELOG](CHANGELOG.md)
+[CHANGELOG.md](https://github.com/n8ron/SE-2021/blob/main/CHANGELOG.md)
 
-[ROADMAP](ROADMAP.md)
+[ROADMAP.md](https://github.com/n8ron/SE-2021/blob/main/ROADMAP.md)
 
 ## Versions
 
